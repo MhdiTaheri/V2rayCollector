@@ -1,4 +1,4 @@
-trojan://bcacaab-baca-baca-dbac-accaabbcbacb@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%94%84%20LATEST-UPDATE%20%F0%9F%93%85%20Fri-18-Dec-2026 00:24
+trojan://bcacaab-baca-baca-dbac-accaabbcbacb@127.0.0.1:1080?security=tls&type=tcp#%F0%9F%94%84%20LATEST-UPDATE%20%F0%9F%93%85%20Fri-18-Dec-2026 03:37
 
 
 
@@ -358,9 +358,6 @@ vless://70f5d3b8-7d31-4d7d-9467-e43752d66fca@sub.shadowsokstes.WoRkErs.DeV:2096?
 vless://48bd4d22-e42f-4749-af6a-85ecf716c823@172.67.73.163:80?path=%2F%3Fed%3D2048&amp;security=none&amp;encryption=none&amp;host=fkhamnei.kosnanatfilterchi.eu.org&amp;type=ws#%40v2rayan
 vless://b9ad895b-12ac-40fc-a5ac-a5b2a1285001@172.67.170.103:443?path=%2F%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;host=3k.pureboy.eu.org&amp;fp=chrome&amp;type=ws&amp;sni=3k.pureboy.eu.org#%40v2rayan
 
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@185.143.178.113:443?security=reality&amp;encryption=none&amp;pbk=7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw&amp;host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cdn.external.exit78.eclipsecore.is&amp;sid=f9fa6cd4cd545ba9#%E2%9C%85%40vmessprotocol
-vless://c35e60e2-cb99-462d-84d0-9ef99f3808b4@aizen-panel-production.up.railway.app:443?path=%2Fstream%2F1ef3def6-064f-4eb8-9624-7dd6f29dff72%3Fed%3D2560&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=aizen-panel-production.up.railway.app&amp;fp=chrome&amp;type=ws&amp;sni=aizen-panel-production.up.railway.app#%E2%9C%85%40vmessprotocol
-vless://a9326747-fcd9-466d-b451-9495457edfae@31.76.35.20:443?type=tcp&amp;security=reality&amp;encryption=none&amp;flow=xtls-rprx-vision&amp;sni=de9.scalenot.com&amp;fp=firefox&amp;pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&amp;sid=48900d5e744ad448#%E2%9C%85%40vmessprotocol
 vless://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@tr.subscriptionservice.ir:8443?security=&amp;encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&amp;host=play.googleapis.com&amp;headerType=http&amp;fp=chrome&amp;type=tcp#%E2%9C%85%40vmessprotocol
 vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&amp;encryption=none&amp;pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=de3.global-cdn.org&amp;sid=f7d0420b8ab26060#%E2%9C%85%40vmessprotocol
 vless://9500bd08-1f96-44ec-b03b-bc6861b6dcb0@144.31.174.8:2083?path=%2Fvless-ws&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;insecure=0&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=onecloudstream.com#%E2%9C%85%40vmessprotocol
@@ -420,6 +417,10 @@ vless://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&am
 vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#%E2%9C%85%40vmessprotocol
 vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&amp;encryption=none&amp;pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=qq&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=deepl.com&amp;sid=15affa0af66dfc79#%E2%9C%85%40vmessprotocol
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.135.82.7:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;fp=&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;security=reality&amp;sid=d4b7e8c1a9f2b3e5&amp;sni=cloudflare.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@185.193.30.94:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
 
 vless://56e626c8-6396-4f81-a20f-3a84bc71164a@fox3.wizard2shop.org:2083?path=%2F%3Fed%3D2560&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=xiz30.wizard2shop.org&amp;fp=360&amp;type=ws&amp;allowInsecure=0&amp;sni=xiz30.wizard2shop.org#%40Easy_Free_VPN
 vless://vpn_connects@clfconnect.pishipishi.pro:8880?path=%2F&amp;security=none&amp;encryption=none&amp;host=hamon.hamimelectronic.ir&amp;type=ws#%40Easy_Free_VPN
@@ -791,6 +792,7 @@ vmess://5c040f1d-45db-43bd-8d46-e4950e433735@185.222.203.6:11371?encryption=auto
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@168.222.66.15:11371?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@158.173.140.8:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
 vmess://5c040f1d-45db-43bd-8d46-e4950e433735@64.204.147.188:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
+vmess://5c040f1d-45db-43bd-8d46-e4950e433735@178.208.179.8:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
 
 
 
@@ -1534,11 +1536,6 @@ ss://48bd4d22-e42f-4749-af6a-85ecf716c823@172.67.73.163:80?path=%2F%3Fed%3D2048&
 ss://b9ad895b-12ac-40fc-a5ac-a5b2a1285001@172.67.170.103:443?path=%2F%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;host=3k.pureboy.eu.org&amp;fp=chrome&amp;type=ws&amp;sni=3k.pureboy.eu.org#%40v2rayan
 ss://eyJhZGQiOiI2Mi42MC4xNzUuMTEwIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ0ZWxld2ViaW9uLmNvbSIsImlkIjoiNWVmM2ZhOGUtNzE3ZC00NDI2LWFhMDYtYTE5MGM4NGEwZmQ3IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiODQ0MCIsInBzIjoiQHYycmF5YW4g8J+YmPCfmIoiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Imh0dHAiLCJ2IjoiMiJ9
 
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@145.239.1.100:8882#%E2%9C%85%40vmessprotocol
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@202.50.253.18:19999#%E2%9C%85%40vmessprotocol
-ss://04bceda2-98aa-4de4-bdf5-868773e552bb@185.143.178.113:443?security=reality&amp;encryption=none&amp;pbk=7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw&amp;host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cdn.external.exit78.eclipsecore.is&amp;sid=f9fa6cd4cd545ba9#%E2%9C%85%40vmessprotocol
-ss://c35e60e2-cb99-462d-84d0-9ef99f3808b4@aizen-panel-production.up.railway.app:443?path=%2Fstream%2F1ef3def6-064f-4eb8-9624-7dd6f29dff72%3Fed%3D2560&amp;security=tls&amp;alpn=http%2F1.1&amp;encryption=none&amp;host=aizen-panel-production.up.railway.app&amp;fp=chrome&amp;type=ws&amp;sni=aizen-panel-production.up.railway.app#%E2%9C%85%40vmessprotocol
-ss://a9326747-fcd9-466d-b451-9495457edfae@31.76.35.20:443?type=tcp&amp;security=reality&amp;encryption=none&amp;flow=xtls-rprx-vision&amp;sni=de9.scalenot.com&amp;fp=firefox&amp;pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&amp;sid=48900d5e744ad448#%E2%9C%85%40vmessprotocol
 ss://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@tr.subscriptionservice.ir:8443?security=&amp;encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&amp;host=play.googleapis.com&amp;headerType=http&amp;fp=chrome&amp;type=tcp#%E2%9C%85%40vmessprotocol
 ss://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&amp;encryption=none&amp;pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=de3.global-cdn.org&amp;sid=f7d0420b8ab26060#%E2%9C%85%40vmessprotocol
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#%E2%9C%85%40vmessprotocol
@@ -1613,6 +1610,11 @@ ss://0ef68b29-266e-4e0a-b935-eaa02975a439@31.56.18.99:443?security=reality&amp;e
 ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#%E2%9C%85%40vmessprotocol
 ss://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&amp;encryption=none&amp;pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=qq&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=deepl.com&amp;sid=15affa0af66dfc79#%E2%9C%85%40vmessprotocol
 ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.135.82.7:52014?encryption=none&amp;flow=xtls-rprx-vision&amp;fp=&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;security=reality&amp;sid=d4b7e8c1a9f2b3e5&amp;sni=cloudflare.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
+ss://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+ss://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@185.193.30.94:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+ss://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+ss://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.138.33:2083?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D512&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=site.check-looks.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=site.check-looks.space#%E2%9C%85%40vmessprotocol
+ss://5c040f1d-45db-43bd-8d46-e4950e433735@178.208.179.8:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#%E2%9C%85%40vmessprotocol
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.151:8080#%40Easy_Free_VPN
 ss://56e626c8-6396-4f81-a20f-3a84bc71164a@fox3.wizard2shop.org:2083?path=%2F%3Fed%3D2560&amp;security=tls&amp;encryption=none&amp;insecure=0&amp;host=xiz30.wizard2shop.org&amp;fp=360&amp;type=ws&amp;allowInsecure=0&amp;sni=xiz30.wizard2shop.org#%40Easy_Free_VPN
